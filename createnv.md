@@ -7,3 +7,5 @@ myenv\Scripts\activate
 #Deactivating the virtual environment
 deactivate
 
+conda activate .\.conda
+conda deactivate
